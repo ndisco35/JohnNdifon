@@ -9,7 +9,7 @@ margin:0;
 padding:0;
 
 box-sizing:border-box;
-
+overflow-x:hidden;
 }
 
 html{
@@ -28,7 +28,7 @@ font-family:var(--body);
 
 line-height:1.7;
 
-overflow-x:hidden;
+
 
 }
 
