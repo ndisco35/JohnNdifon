@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
         PRELOADER
     =========================================*/
 
-    const loader = document.querySelector(".loader");
+    /* const loader = document.querySelector(".loader");
 
     window.addEventListener("load", () => {
         setTimeout(() => {
@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
         }, 600);
     });
 
-
+*/
     /*=========================================
         MOBILE MENU
     =========================================*/
